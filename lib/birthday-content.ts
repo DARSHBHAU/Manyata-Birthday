@@ -10,11 +10,11 @@ export const birthdayContent = {
     closing: 'May you dont have any problems in life,\nKrish',
   },
   memories: [
-    { image: '/images/memory-01.jpeg', alt: 'Aankh Phaadh Photo', date: 'Kaatilana Ladki', caption: 'Some Pictures Don\'t require any captions', note: 'Ye to yaad hi hogi :) The OG photo. Kuchh shabd na hai iske liye sirf hasi aati hai' },
-    { image: '/images/memory-02.jpeg', alt: 'Dr\. Jhatka', date: 'No comments', caption: 'Galleries are filled with bad photos this one is too!', note: 'Bhai ye photo jabse birthday pe dekhli tumhare tabse andekha hi nhi ho paa rhi hai' },
-    { image: '/images/memory-03.jpeg', alt: 'Vichitra Prani', date: 'Hasne Laga Hun', caption: 'Learning Fake Smile.', note: 'Tumhare saath hi nakli hasi bhi hasna seekh liya.' },
-    { image: '/images/memory-04.jpeg', alt: 'Idhar Dekho', date: 'Lagta Udhar Momos Hai', caption: 'Tedhe Muh Wali Aesthetic Photo', note: 'Itna tedha muh karogi to gardan dard hojaygi.' },
-    { image: '/images/memory-05.jpeg', alt: 'Bhalu', date: 'Aesthetic Bhalu', caption: 'Bheegi Billi', note: 'Pata nhi kyu blur effect aur muh se bheegi billi lag rhi.' },
+    { image: '/Manyata-Birthday/images/memory-01.jpeg', alt: 'Aankh Phaadh Photo', date: 'Kaatilana Ladki', caption: 'Some Pictures Don\'t require any captions', note: 'Ye to yaad hi hogi :) The OG photo. Kuchh shabd na hai iske liye sirf hasi aati hai' },
+    { image: '/Manyata-Birthday/images/memory-02.jpeg', alt: 'Dr\. Jhatka', date: 'No comments', caption: 'Galleries are filled with bad photos this one is too!', note: 'Bhai ye photo jabse birthday pe dekhli tumhare tabse andekha hi nhi ho paa rhi hai' },
+    { image: '/Manyata-Birthday/images/memory-03.jpeg', alt: 'Vichitra Prani', date: 'Hasne Laga Hun', caption: 'Learning Fake Smile.', note: 'Tumhare saath hi nakli hasi bhi hasna seekh liya.' },
+    { image: '/Manyata-Birthday/images/memory-04.jpeg', alt: 'Idhar Dekho', date: 'Lagta Udhar Momos Hai', caption: 'Tedhe Muh Wali Aesthetic Photo', note: 'Itna tedha muh karogi to gardan dard hojaygi.' },
+    { image: '/Manyata-Birthday/images/memory-05.jpeg', alt: 'Bhalu', date: 'Aesthetic Bhalu', caption: 'Bheegi Billi', note: 'Pata nhi kyu blur effect aur muh se bheegi billi lag rhi.' },
 
     
   ],
